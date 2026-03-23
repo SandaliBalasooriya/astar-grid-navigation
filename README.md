@@ -41,5 +41,5 @@ X  Obstacle
 
 ## Author
 
-Sandali Balasooriya — AI & Data Science undergraduate at IIT  
+Sandali Balasooriya - AI & Data Science undergraduate at IIT  
 [LinkedIn](https://www.linkedin.com/in/sandalibalasooriya) 
